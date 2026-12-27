@@ -31,13 +31,13 @@ Control your desktop music library from your phone or from an another device. Re
 
 ## ✨ Features
 
-- **Real-time playback** — live track info, album art, and progress via Server-Sent Events
-- **Transport controls** — play, pause, next, previous, and favorite toggle
-- **Auto-connect** — saves your config and reconnects on next visit
-- **Dynamic theming** — accent color matches Astra's visualizer line color
-- **Responsive design** — works on phones, tablets, and desktops
-- **One-tap disconnect** — quick logout from the header to switch connections
-- **Standalone binary** — no Node.js required, just double-click and go
+- **Real-time playback** - live track info, album art, and progress via Server-Sent Events
+- **Transport controls** - play, pause, next, previous, and favorite toggle
+- **Auto-connect** - saves your config and reconnects on next visit
+- **Dynamic theming** - accent color matches Astra's visualizer line color
+- **Responsive design** - works on phones, tablets, and desktops
+- **One-tap disconnect** - quick logout from the header to switch connections
+- **Standalone binary** - no Node.js required, just double-click and go
 
 ## 🚀 Quick Start
 
